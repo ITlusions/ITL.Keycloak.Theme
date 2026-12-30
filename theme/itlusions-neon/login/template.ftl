@@ -36,6 +36,13 @@
     <!-- Main theme stylesheet -->
     <link href="${url.resourcesPath}/css/login.css" rel="stylesheet" />
     
+    <script type="importmap">
+        {
+            "imports": {
+                "rfc4648": "${url.resourcesCommonPath}/vendor/rfc4648/rfc4648.js"
+            }
+        }
+    </script>
     <#if properties.scripts?has_content>
         <#list properties.scripts?split(' ') as script>
             <script src="${url.resourcesPath}/${script}" type="text/javascript"></script>
